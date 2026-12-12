@@ -5,8 +5,10 @@ import axios from "axios";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import "./AdminProfile.css";
+import API_BASE_URL from "../services/api";
 
-const API = "http://localhost:8080/api/auth";
+
+const API = `${API_BASE_URL}/api/auth`;
 
 const getApiMessage = (data, fallback) => {
   if (typeof data === "string") {

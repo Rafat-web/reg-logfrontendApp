@@ -4,6 +4,8 @@ import { useNavigate, Link } from "react-router-dom";
 import axios from "axios";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import API_BASE_URL from "../services/api";
+
 
 function ChangePassword() {
   const navigate = useNavigate();
@@ -42,7 +44,7 @@ function ChangePassword() {
       setLoading(true);
 
       const response = await axios.post(
-        "http://localhost:8080/api/auth/change-password",
+        `${API_BASE_URL}/api/auth/change-password`,
         {
           currentPassword,
           newPassword

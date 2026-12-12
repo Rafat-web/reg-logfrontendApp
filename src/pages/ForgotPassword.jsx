@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import axios from "axios";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import API_BASE_URL from "../services/api";
 
 function ForgotPassword() {
   const [email, setEmail] = useState("");
@@ -19,7 +20,7 @@ function ForgotPassword() {
 
     try {
       const response = await axios.post(
-        "http://localhost:8080/api/auth/forgot-password",
+        `${API_BASE_URL}/api/auth/forgot-password`,
         { email }
       );
 

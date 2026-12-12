@@ -3,6 +3,8 @@ import { useNavigate, Link } from "react-router-dom";
 import axios from "axios";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import API_BASE_URL from "../services/api";
+
 
 function Login() {
   const navigate = useNavigate();
@@ -20,7 +22,7 @@ function Login() {
 
     try {
       const response = await axios.post(
-        "http://localhost:8080/api/auth/login",
+       `${API_BASE_URL}/api/auth/login`,
         {
           email,
           password,

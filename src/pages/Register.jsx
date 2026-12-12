@@ -4,6 +4,8 @@ import { useNavigate, Link } from "react-router-dom";
 import axios from "axios";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import API_BASE_URL from "../services/api";
+
 
 function Register() {
   const navigate = useNavigate();
@@ -34,7 +36,7 @@ function Register() {
 
     try {
       const response = await axios.post(
-        "http://localhost:8080/api/auth/register",
+        `${API_BASE_URL}/api/auth/register`,
         form
       );
 

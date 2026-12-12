@@ -1,8 +1,8 @@
-
+import API_BASE_URL from "./api";
 import axios from "axios";
 
-const API_URL = "http://localhost:8080/api/payment";
-const ORDERS_API_URL = "http://localhost:8080/api/orders";
+const API_URL = `${API_BASE_URL}/api/payment`;
+const ORDERS_API_URL = `${API_BASE_URL}/api/orders`;
 
 export const createPaymentOrder = async (orderData) => {
   const response = await axios.post(

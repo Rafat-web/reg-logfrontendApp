@@ -4,6 +4,8 @@ import axios from "axios";
 import { Eye, EyeOff } from "lucide-react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import API_BASE_URL from "../services/api";
+
 
 function ResetPassword() {
   const [searchParams] = useSearchParams();
@@ -66,7 +68,7 @@ function ResetPassword() {
 
     try {
       const response = await axios.post(
-        "http://localhost:8080/api/auth/reset-password",
+        `${API_BASE_URL}/api/auth/reset-password`,
         {
           token,
           newPassword,

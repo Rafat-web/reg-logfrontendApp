@@ -1,7 +1,7 @@
-
+import API_BASE_URL from "./api";
 import axios from "axios";
 
-const API = "http://localhost:8080/api/categories";
+const API = `${API_BASE_URL}/api/categories`;
 
 const config = (token) => ({
   headers: {
