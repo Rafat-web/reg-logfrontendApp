@@ -1,0 +1,139 @@
+
+.admin-profile-page {
+  max-width: 900px;
+  margin: 45px auto;
+  padding: 20px;
+  color: #26382d;
+}
+
+.admin-profile-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.admin-profile-header h2 {
+  color: #173d2b;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.admin-profile-header p {
+  color: #777;
+}
+
+.profile-card {
+  background: #fffefa;
+  border: 1px solid #e8e1d5;
+  border-radius: 14px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 18px rgba(30, 55, 38, 0.05);
+}
+
+.profile-card h3 {
+  color: #173d2b;
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+.profile-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.profile-info p {
+  margin: 0;
+  padding: 14px;
+  background: #f7f5ee;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+.profile-card label {
+  display: block;
+  font-weight: 600;
+  margin: 15px 0 8px;
+}
+
+.profile-card input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d9d5ca;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  background: #fff;
+}
+
+.profile-card input:focus {
+  border-color: #d99520;
+  box-shadow: 0 0 0 3px rgba(217, 149, 32, 0.13);
+}
+
+.profile-card button {
+  margin-top: 15px;
+  padding: 13px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #173d2b;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.profile-card button:hover {
+  background: #285b3e;
+}
+
+.profile-card button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.profile-message {
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  background: #edf7ed;
+  color: #246b35;
+}
+
+.profile-error {
+  padding: 12px 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  background: #fff0ee;
+  color: #b42318;
+}
+
+.profile-back-link {
+  display: block;
+  text-align: center;
+  margin: 30px 0;
+  color: #173d2b;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.profile-back-link:hover {
+  color: #d99520;
+}
+
+@media (max-width: 600px) {
+  .admin-profile-page {
+    margin: 25px auto;
+    padding: 14px;
+  }
+
+  .profile-card {
+    padding: 20px;
+  }
+
+  .profile-info {
+    grid-template-columns: 1fr;
+  }
+}
